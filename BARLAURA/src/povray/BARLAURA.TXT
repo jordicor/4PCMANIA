@@ -1,0 +1,29 @@
+Parsing Options
+  Input file: barlaura.pov (compatible to version 3.0)
+  Remove bounds........On  Split unions........Off
+  Library paths: C:\POVRAY3\include C:\POVRAY3\
+Output Options
+  Image resolution 1600 by 1200 (rows 1 to 1200, columns 1 to 1600).
+  Output file: barlaura.tga, 24 bpp Targa
+  Graphic display......On  (type: 0, palette: 3, gamma:  2.2)
+  Mosaic preview......Off
+  CPU usage histogram.Off
+  Continued trace.....Off  Allow interruption..Off  Pause when done.....Off
+  Verbose messages....Off
+Tracing Options
+  Quality:  9
+  Bounding boxes.......On  Bounding threshold: 3 
+  Light Buffer.........On  Vista Buffer.........On  Draw Vista Buffer...Off
+  Antialiasing.........On  (Method 1, Threshold 0.300, Depth 3, Jitter 1.00)
+  Radiosity............On
+Animation Options
+  Clock value....   0.000  (Animation off)
+Redirecting Options
+  All Streams to console..........On
+  Debug Stream to console.........On
+  Fatal Stream to console.........On
+  Render Stream to console........On  and file render.out
+  Statistics Stream to console....On
+  Warning Stream to console.......On
+
+Scene contains 13383 frame level objects; 0 infinite.

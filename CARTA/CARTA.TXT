@@ -1,0 +1,699 @@
+C¢rdoba, Martes 31 de Marzo de 1998
+
+  Hola!
+       Me llamo Jordi Corrales JimÇnez, tengo 17 a§os, y llevo aproximadamente
+1 a§o y medio haciendo im†genes en mi ordenador, pero por simple pereza
+nunca me hab°a decidido a enviar ninguna, adem†s al principio las veia de muy
+poca calidad.
+       Pero ha llegado el momento en que he decidido enviar estas 51 im†genes
+que reflejan todo el trabajo que llevo como infografista. En verdad no ten°a
+pensado enviar las im†genes ya que las hago para disfrute personal pero varias
+razones me han hecho cambiar de opini¢n: una de ellas es que una de mis
+im†genes (HUMA.JPG) y su segunda parte (HUMA2.JPG) son un ziggurat, el cual
+renderizÇ con mucho esfuerzo hace ya bastante tiempo, y estaba muy orgulloso
+de Çl, adem†s nadie hab°a hecho una imagen parecida, pero en la renderman°a
+n£mero 12 apareci¢ un flamante ziggurat, hecho por Victor Tovio Ciercoles, el
+cual hizo un ziggurat que (para mi gusto) es casi mejor que el mio, menos por
+la textura, y desde aqu° quiero decirle que si est†n estas dos im†genes no
+son una copia de su trabajo, ya que creo que se me ocurri¢ antes, por lo cual
+he decidido enviar mis im†genes antes que se me adelanten otra vez.
+        Adem†s de esta raz¢n hay otra muy l¢gica: si alg£n dia se me estropea
+el ordenador y pierdo la informaci¢n lo perderÇ todo, con lo que si envio las
+im†genes y se publican (eso espero) podrÇ tener una copia en CD.
+
+*****************************≠≠≠≠AVISO!!!!**********************************
+ A PARTIR DE AQUI, HAY UNA ININTERMINABLE CARTA LLENA DE EXPLICACIONES DE
+ COMO SE HAN HECHO LAS IMAGENES, TODA PERSONA QUE PRECIE SU TIEMPO LIBRE
+ QUE SE ABSTENGA A LEER EL RESTO DE LA CARTA. LOS INTERESADOS EN SABER
+ MAS SOBRE LAS IMAGENES QUE SIGAN LEYENDO.
+****************************************************************************
+
+
+        Una vez ya he soltado todo este discurso (a£n queda mucho m†s) voy a
+proceder a dar algunas explicaciones m†s, ya que quiero que se sepa que con
+un ordenador "malo" se pueden hacer im†genes "buenas". En otras palabras, yo
+tengo un IBM VALUE POINT, el cual en sus tiempos era medio bueno, pero por
+tener memoria con paridad, 4 MB de RAM me cuestan un dineral, por lo que
+estoy condenado a tener un 486DX2 50 MHZ con 4MB de RAM hasta que no me forre
+un poco (y como eso no es probable llevo as° cerca de 2 a§os), adem†s el HD
+es algo peque§o, 270 MB, de los cuales 115 se los lleva WINDOWS 95.
+        Una vez definido mi ordenador ya se ve m†s dif°cil de hacer las
+im†genes que he hecho, pero cada uno tiene sus trucos: por ejemplo YO SIEMPRE
+HE UTILIZADO MORAY para hacer mis im†genes, pero no funciona si no se tiene
+al menos 8 MB de RAM por lo cual tengo que hacer memoria virtual con el
+programa de JosÇ Luis Alvarez Fern†ndez, que sin Çl no estar°a contando ahora
+mismo nada, as° que GRACIAS!!!!!!!!; suelo poner memoria de 16384 para que
+sobre un poco ya que nada m†s empezar MORAY se chupa cerca de 3 MB y si hay
+demasiados objetos y poca memoria se relentiza.
+        Cuando me pongo a hacer las im†genes en MORAY, suelo tirarme bastante
+rato, ya que quiero que se queden bien, pero el problema est† cuando POV tiene
+que renderizar:
+
+        1ß- MORAY genera un archivo por cada "rotat_sweep" y hace que POV
+        tenga que releer un mismo fichero, por lo que los suelo borrar y
+        poner include y el archivo .inc que es y los dem†s se borran (esto
+        lo empezÇ a hacer al cabo de un tiempo de empezar a hacer las primeras
+        im†genes)
+
+        2ß- Si pones demasiada definici¢n en los objetos que son editados luego
+        se tira media hora POV haciendo el parsing (por lo que bajÇ la media
+        definici¢n de los objetos a 2)
+
+        3ß- MORAY no suele acertar mucho en las operaciones CSG (por lo que
+        tengo que hacer mil y una pruebas)
+
+        4ß- Por £ltimo, TODOS LOS EFECTOS ATMOSFêRICOS DE POV 3.0 SON
+        INIMAGINABLEMENTE LENTOS (por lo que me los renders se tiran siglos)
+
+
+      Como £ltima explicaci¢n quiero decir que, en el directorio MIOS tengo
+unas im†genes (mis primeras im†genes) las cuales no tienen archivo de
+generaci¢n porque en aquellos tiempos no ten°a ni idea que hac°a falta
+presentarlos para demostrar la autor°a de la obra, de todas maneras intentarÇ
+explicar como hice las im†genes para los que no me crean (aunque casi ni me
+acuerdo).
+      Por cierto los archivos de generaci¢n est†n comprimidos con PKZIP.
+      Acto seguido voy a describir el proceso de creaci¢n,el por quÇ de la
+im†gen y el tiempo de render.
+
+Todas las im†genes al renderizarse se utiliz¢ +QR +A +W1024 +H768 y se
+puso el nombre y comprimieron a .JPG con PHOTOFINISH 3.0
+
+ABRE
+--------
+Esta imagen, se ve claramente que es el cielo en el que se abre una puerta
+dando paso al universo.
+La dibujÇ un dia en el instituto, por intentar hacer algo abstracto pero
+me sali¢ esto, como me gust¢, decid° renderizarlo.
+La puerta es un cubo, aunque el manillar es una extrusi¢n. Los planetas,
+son en verdad realmente grandes, por lo que los tuve que alejar.
+TIEMPO DE RENDER= 5 horas aprox.
+
+BAR2
+--------
+Esta es la segunda versi¢n del bar de mi cu§ado, el cual me pidi¢ que le
+pusiera una foto en el men£ de la comida y yo renderizÇ el bar, la
+primera versi¢n fue tan mala que la borrÇ.
+Bueno, esta fue m†s complicada de hacer, adem†s era dif°cil de memorizar
+c¢mo era el bar, por lo que decid° dibujarlo, una vez hecho esto, fue m†s
+f†cil.
+La barra, es extruida, el techo tambiÇn, las mesas son cubos y cilindros,
+y la publicidad de PEPSI un bitmap.
+TIEMPO DE RENDER= 13 horas aprox.
+
+
+BARCA
+------
+Esta imagen, es un poco rara, ya que lo £nico que se ve es una barca, la cual
+tiene un aura a su alrededor. La hice porque so§Ç que hab°a una barca que
+podia flotar en el aire, con un aura casi idÇntica a la que he hecho, y como
+me llam¢ la atenci¢n el sue§o, hice esta im†gen.
+Para hacer la barca me cost¢ muy poco, ya que con un "rotat_sweep" y unos cubos
+consegu° hacerla. Luego le puse unos halos, los primeros sin turbulencia para
+que diera aspecto de tener una burbuja y los segundos con turbulencia para que
+pareciera una especie de "niebla" que tenia alrededor. La imagen barca.gif es una prueba
+que hice.
+TIEMPO DE RENDER= 7 horas aprox.
+
+BARLAURA
+--------
+Esta es la im†gen que m†s me ha costado hacer de todas las que tengo y de las que
+m†s orgulloso estoy de ella, porque la considero la mejor. Es simplemente el bar
+de un amigo, en el que siempre estoy, y como me pidieron de hacer un men£ en el
+ordenador se me ocurri¢ la idea de poner de foto un render del bar, pero mucho mejor
+hecho que BAR2.JPG, ya que le iba a poner m†s empe§o. Todos los dias me llevaba un
+papel y dibujaba las cosas que ten°a, como eran, etc. e iba haciendo todos los objetos
+uno a uno, la cafetera, la maquina tragaperras, etc. En total me tirÇ 3 semanas en
+hacerlo todo, y me dio muchos problemas, ya que se me relentizaba MORAY un mont¢n ya
+que ten°a demasiados objetos.
+Para hacer la imagen, tuve que hacer muchas, muchas cosas, ya que los vasos son cilindros,
+pero las botellas son superficies de revoluci¢n (las cuales chupan mucha memoria) y tuve
+que copiar bastante botellas. Las mesas, que son cilindros y cubos, junto con las sillas,
+que son m†s cubos y cilindros, al copiarlas para hacer las que hab°an realmente bajaron mi
+memoria de una manera m†s que considerable; adem†s la cortina que da hacia la cocina, son
+una gran agrupaci¢n de cilindros (contÇ cuantas tiras tenia la cortina para hacerla en
+cilindros) lo cual me quit¢ tambiÇn mucha memoria. La barra, es una extrusi¢n, pero como
+la parte inferior y la superior es diferente a la media, tuve que copiarla surgiendo m†s
+poligonos... luego los taburetes, que son cilindros y aros, y por £ltimo la puerta, que es
+un cubo, que tambiÇn tiene una extrusi¢n que es la maneta para para abrir. Los espejos son
+cubos con el m†ximo de reflejo, donde se posan las botellas en los espejos son cubos y
+m†s extrusiones. Una vez acabÇ la imagen, cada vez que mov°a el raton un poquito MORAY
+empezaba a pensar y hasta 2 o 3 minutos despuÇs no paraba, incluso para llegar al bot¢n para
+salvar la imagen me cost¢.
+La imagen BARMINI.JPG es una versi¢n reducida de la misma ya que esta es la £nica im†gen
+que hice a 1600*1200, y como windows me muestra las im†genes tan grandes muy lentamente, la
+reescale con PHOTOFINISH y la guardÇ.
+TIEMPO DE RENDER= 87 horas,20 minutos y 57 segundos exactamente (lo apuntÇ)
+
+BASTA
+-----
+Creo que no hace falta explicar en quÇ me vasÇ, simplemente, cuando mataron
+a Miguel Angel Blanco, yo tambiÇn quise aportar mi parte he hice esto y una
+animaci¢n que enviÇ.
+Fue f†cil hacer esta imagen, con editar un "trans_sweep", o sea extruir (al
+menos yo creo que eso es lo que se hace) tuve suficiente, el resto se hizo
+solo.
+TIEMPO DE RENDER= 1 hora aprox.
+
+BIFACE
+------
+Un mecha, el £ltimo que he hecho hasta ahora, que aunque no me llega a
+convencer creo que me ha quedado result¢n. La finalidad de este artefacto
+es la de ir pisando todo lo que se le interponga en su camino para dar
+paso a sus otros compa§eros "menores" que acabar°an la faena de exterminar
+a los enemigos. Tiene dos grandes ca§ones en la parte frontal, los cuales,
+se suponen que disparan con tal fuerza que la cabeza que dispara girar°a,
+pero como en la parte posterior es idÇntico, empezar°a a disparar mientras
+gira. Tiene principalmente el fallo que tiene un apoyo muy peque§o para las
+dimensiones que tiene, por lo cual su punto dÇbil son los pies, pero de todas
+maneras al ser tan inmenso (tan grande como las monta§as, o sea unos 200-250
+metros de altura) su mismo peso le ayuda a que sea dif°cil de abatir.
+Me surgi¢ la idea de hacer este mecha cuando se publicaron unos cuantos hace
+unos meses, y empezÇ a hacer algunos, acabando con este. Por cierto, la mayor°a
+de los mechas que la gente env°a se parecen demasiado al t°pico de Robocop.
+Para crearlo solamente utilicÇ para la cabeza una esfera y un aro, unos
+cilindros para los ca§ones y poco m†s, y las monta§as con la orden de MORAY
+"Heightfield", tambiÇn puse un flare, ya que desde que sali¢ este "plug-in",
+me encant¢ y lo he puesto en muchas de mis im†genes.
+TIEMPO DE RENDER= 8 horas aprox.
+
+BSG
+---
+Bueno.... de esto yo no se nada.... es que me pidieron unas amigas que les
+hiciera un "logo" de su grupito de musica... y sali¢ esto....
+Es verdad, es una horterada, la imagen y el nombre del grupo pero aprend° a
+utilizar los flares ya que en esta imagen fue la primera en que los utilicÇ.
+Todas las letras son extrusiones, que fui editando desde MORAY con paciencia
+y el flare, pues lo puse a mano.
+TIEMPO DE RENDER= 5 horas aprox.
+
+CHOCOBO
+-------
+Mira por d¢nde, Çsta im†gen tambiÇn es una de mis preferidas. Pero m†s que todo
+porque se le da un aire a un chocobo de verdad y el meteorito tampoco est† mal.
+Indudablemente, esta im†gen est† inspirada en el £nico, fant†stico, maravilloso,
+inmejorable, insuperable, ingenioso, m†gico, impresionante, flipante y
+enganchante FINAL FANTASY VII, el cual para m° es una obra maestra entre los
+videojuegos, una joya de otro mundo, ya que tiene unos gr†ficos que no ser°a capaz
+de hacer en este ordenador ni en sue§os, adem†s las invocaciones son algo que
+desborda imaginaci¢n, fantas°a y maestr°a, con toda clase de efectos gr†ficos que
+todav°a no se c¢mo se han hecho. Por ejemplo, la invocaci¢n de Bahamut Cero es
+buen°sima, pero la de Hades... y la de Ifrit... la de los Caballeros de la Mesa
+Redonda tambiÇn es muy buena, la verdad es que este juego me maravill¢ (ya que ahora
+lo he visto todo y no estoy tan maravillado, porque una vez que matÇ a las 2 ARMA dejÇ
+ya de jugar tanto, ya que mato a Sefirot en un momento, quitando 9999 con cada espadazo
+del Omnil†tigo, estoy al nivel 99 con todos, tengo todas las magias maestras, las
+invocaciones, comandos y magia maestra, comando maestro y invocaci¢n maestro).
+El caso es que me di¢ por hacer un chocobo, el cual fue un poco dif°cil ya que quer°a
+que saliera exacto, as° que me fui a la granja de Choco-Billy, y al intentar dar de comer
+a un chocobo que no est† se ve transparente y as° me fijÇ mejor en c¢mo hacerlo.
+UtilicÇ m†s que todo superficies de revoluci¢n y cilindros, aunque tambiÇn utilice una
+operaci¢n CSG para el pico y conos para las u§as. El meteorito me cost¢ media vida que se
+le viera el halo como yo quer°a pero al final qued¢ bien, pero me tard¢ mucho. Por cierto,
+®con que programa se han hecho las invocaciones del FFVII?
+TIEMPO DE RENDER= 27 horas aprox.
+
+COFRADIA
+--------
+Me inspirÇ b†sicamente en una carta que un juego de rol de un amigo, el juego
+creo que se llama "La ira del drag¢n" pero no me acuerdo bien; el caso es que
+vi un dibujo muy bueno, que vi que era f†cil de renderizar y no tuve m†s que
+pedirle la carta y ponerme manos a la obra.
+Principalmente, se trata de cubos, y cilindros, aunque tambiÇn utilizÇ dos
+bitmaps para crear las monta§as, las cuales deber°an de dar sensaci¢n que el
+castillo est† alto, y para acentuarlo puse niebla (el ovni de la monta§a de
+la izquierda est† por que pensÇ que podr°a dar a entender que los ovnis
+pueden haber estado durante toda la historia humana, ya que como soy un
+forofo de las cosas paranormales no me pude resistir...)
+TIEMPO DE RENDER= 17 horas aprox.
+
+COMETA
+------
+Pas¢ hace poco el cometa HALE-BOOP, el cual fue mostrado en la T.V. hecho por
+ordenador y me gust¢ e intentÇ hacer yo uno.
+Pero fallÇ, ya que es una de mis peores im†genes, usÇ un foco de luz para
+hacer la cola, una esfera de cabeza y le pasÇ un poco el PHOTOSHOP con motion
+blur para dar m†s sensaci¢n.
+TIEMPO DE RENDER= 45 min. apox.
+
+CORAZON
+-------
+Uyyy, que bonito, un coraz¢n... pues s°, esta im†gen la hice para luego imprimirla
+y d†rsela a mi novia, por lo cual esta im†gen est† dedicada a mi novia MARIA, a la
+cual quiero mucho.
+Bueno, para hacer el coraz¢n simplemente hice una superficie de revoluci¢n de color
+rojo y para la flecha un cilindro y unas extrusiones para la cola. Las letras fueron
+puestas con PHOTOFINISH.
+TIEMPO DE RENDER= 30 min! aprox.
+
+
+ESPACIO
+-------
+Esta fue una locura pasajera por los halos,ya que acababa de descubrirlos y
+me dediquÇ a hacer im†genes espaciales con halos s¢lo por probarlos, pero por
+desgracia con esta im†gen y pocas m†s se me quitaron las ganas al ver el tiempo
+que necesitaban los halos.
+TIEMPO DE RENDER= 10 horas aprox.
+
+ESPADA
+------
+Estuve viendo el primer caballero, y me entraron ganas de hacer algo que fuera
+de aquellos tiempos, por lo cual hice una espada, pero m†gica para que as°
+tenga m†s misterio. Se trata de una espada que cuando se empu§a, desprende
+fuego por la hoja, cuanta m†s energ°a se utilice m†s desprende, y el indica-
+dor de energ°a es la esfera verde que tiene.
+La vaina, fue f†cil, la empu§adura ni me acuerdo, pero lo que me acuerdo es que
+para hacer el fuego y la esfera verde utilicÇ halos y que tard¢ mucho por eso.
+TIEMPO DE RENDER= 9 horas aprox.
+
+ESPECTRO
+--------
+Esta es la £ltima im†gen que he hecho de todas, y personalmente, comparando con
+las primeras he progresado bastante. La idea de hacer una imagen as° es porque me
+gustan mucho los fen¢menos paranormales, tambiÇn estuve jugando a Resident Evil D.C.
+y adem†s me puse a escuchar la m£sica del Alien Trilogy...
+Entonces me puse a dibujar, lo que quer°a que saliera, intentando dar un aspecto
+misterioso (no de miedo), una casa vieja, abandonada, en la cual entra luz del
+exterior por las ventanas, pero dentro se manifiesta un fantasma, levantando las sillas,
+la mesa, etc. No puse a la imagen el nombre de fantasma porque lo ve°a demasiado t°pico.
+En lo que m†s me esforcÇ fue en que se vieran las luces en las paredes para que ambientara
+un poco, pero era muy dif°cil que se viera entrar la luz por las ventanas y tambiÇn las de
+las paredes, pero probando mucho con los valores de la atm¢sfera lo consegu° pero para
+rematar le puse unos halos al fantasma para que brillara y resaltara consiguiendolo pero
+tambiÇn tardando m†s. Las sillas son pr†cticamente las que utilicÇ en BARLAURA.JPG, as° que
+con importarlas y modificarlas ya estaban y la mesa no tiene mucho secreto, aunque me cost¢
+un poco (por cierto es la misma que la de mi sal¢n). Por £ltimo hice el fantasma con una
+superficie de revoluci¢n y transparentando un poco.
+TIEMPO DE RENDER= 30 horas aprox.
+
+EXPLORA
+-------
+Esto es una versi¢n de la im†gen OBSERVA.JPG, pero un poco mejorada, ya que con
+la otra, con la euforia de los halos y mis paranoias ufol¢gicas tuve el fallo de
+hacer el ovni como las 3/4 partes de la tierra, y adem†s se veia muy cerca la
+sombra y daba un aspecto muy irreal.
+Con coger la im†gen que he dicho antes y retocarla un poco consegu° mejorar las
+cosas, ya que aumentÇ el tama§o del planeta, quitÇ los mandos de control del ovni,
+etc... por cierto habia halos.....
+TIEMPO DE RENDER= 19 horas aprox.
+
+FADAO
+-----
+Otro mecha, este me gusta mucho m†s, ya que lo estuve pensando un rato antes de
+dibujarlo, ya que quer°a fuera muy bueno para combatir. Los ojos sirven para visi¢n
+nocturna, la boca, se abre y lanza un potent°simo laser (como el centinela del juego
+X-MEN children of the Atom, que por cierto me va con memoria virtual de 43 MB.), los
+hombros, son un medio de ataque muy bueno, ya que embiste con ellos y pincha a todo
+el que se ponga delante, en las espaldas tiene un propulsor para poder volar, al ser
+de aspecto humano, tiene sus mismos movimientos (o m†s) por lo cual es dif°cil de
+abatir, ya que tiene gran rapidez de movimientos, en los pu§os tiene unos pinchos que
+contienen alto voltaje por lo cual son letales si se tocan y si adem†s pincha a alguien
+con ellos... y por £ltimo su arma principal, que es el rub° que tiene en la frente, el
+cual tirar°a un disparo parecido al que tira la nave de ID4 cuando acaba el tiempo, pero
+con el a§adido de ser en todas direcciones (la cabeza gira) y m†s ancho. Cualquier cosa
+que estÇ en unos 700 Kms. a la redonda desaparece sin poder hacer nada. Pero como
+eso de poner superpoderes a los mechas es muy f†cil he aqu° su punto dÇbil: una vez ha
+tirado su superdisparo con su arma principal debe descansar por 30 min. pudiendo tan s¢lo
+caminar (ni volar, golpear, embestir, pinchar...) lo cual en teor°a le dar°a tiempo a
+recargarse ya que hasta que llegue alguien desde tal distancia a pasado el tiempo, pero si
+alguien se atreve a retar a mi indestructible mecha FADAO lo espero gratamente, eso s°,
+debe de hacer un buen mecha, ya que adem†s de ser r†pido para llegar tiene que ser fuerte
+(tal vez el mio tenga baterias de emergencia de corto per°odo, como en evangelion), as° que
+si alguien tiene argumentos y imaginaci¢n suficiente que me rete.
+Bueno pasando de desaf°os, para hacerlo que tenido que utilizar muchas "rotat_sweep" o
+superficies de revoluci¢n (lo son ®no?), ya que los brazos, el tronco, las piernas, etc.
+eran imposibles de hacer con primitivas, lo cual ha hecho que ocupara mucha memoria, los
+pinchos de los hombros son indudablemente conos, luego los edificios que hay son para que se
+viera el tama§o del mecha, y declararlo defensor de Gehni city, de la provincia de Gehni world.
+El rascacielos es un cubo, con m†s cubos como cristales, los otros son esferas cortadas o
+superellipsoids. A§ad° niebla para que quedara m†s result¢n, pero una vez m†s lo £nico que
+hizo fue hacer que tardara m†s el render.
+TIEMPO DE RENDER=28 horas aprox.
+
+FIGHTER
+-------
+Hace un tiempo, me entraron ganas de hacer un videojuego de lucha (y todavia
+tengo ganas), por lo que me puse a dise§arlo, los men£s, opciones, etc. en
+lo que se incluia los personajes, por lo que met° a este luchador, que aunque
+fue de prueba, me gust¢ la im†gen y la dejÇ.
+Esta im†gen fue dif°cil de hacer, ya que con POV es casi imposible hacer
+cualquier tipo de persona, por lo que le dediquÇ mucho tiempo, sobre todo en
+la textura de la piel para que pareciera de carne y no de plastico o madera.
+Adem†s, todo el personaje est† hecho a base de superficies de revoluci¢n, o
+sea "rotat_sweep" (eso es lo que pone en MORAY, si no es eso perd¢n por mi
+ignorancia). Lo malo de hacer as° al personaje es que ocupa demasiada memoria,
+y que adem†s para que POV entienda las sentencias hay que ponerlo en el modo
+"glyph", por lo que genera un archivo para cada miembro (repitiendo archivos
+para nada, como por ejemplo los brazos, piernas, etc.). El fondo es un
+bitmap y las barras y las letras evidentemente las hice con un programa de
+retoque fotogr†fico (PHOTOFINISH). Una vez hice la im†gen vi que hab°a un
+fallo que en las pruebas a baja resoluci¢n no se ve°a: la luz pegaba muy fuerte
+en el suelo y dejaba un destello en la bota que queda horrible. Pero como ya
+estaba hecha la im†gen, la dejÇ as°.
+TIEMPO DE RENDER= 11 horas aprox.
+
+FIGHTER3
+--------
+Como es de suponer es la tercera parte de la imagen anterior, la cual el £nico
+cambio que tiene es la atm¢sfera y haberle quitado las barras de energ°a, ya que
+era una prueba para ver como chocaba la luz contra un personaje en vez de contra
+un objeto normal o primitiva (cubo, esfera, etc.)
+Cambiando un poco la c†mara, poniendo un foco de luz al lado y con much°simas
+pruebas consegu° hacer la im†gen, ya que el personaje ya lo ten°a, pero la luz no
+se ve°a, adem†s no sab°a por quÇ, as° que probÇ en hacer de todo, quitando fuerza
+a la luz principal, aumentando mucho la otra, etc. Por culpa de haber tanta
+atm¢sfera la im†gen tard¢ mucho.
+TIEMPO DE RENDER= 13 horas aprox.
+
+GEHNI
+-----
+Gehni, es mi nombre en inglÇs, ya que me llamo (mi nombre entero) JORDI JUAN DANIEL
+as° que los pasÇ a inglÇs saliendo GEORGE JOHN DENNIS, y cogiendo un poco de cada
+sali¢ GEHNI, el cual es convert° en mi nombre de pila y como me gust¢ me di¢ por hacer
+una im†gen con mi "alias" para posiblemente firmar las im†genes con ese nombre, o logo
+que hiciera, pero al final acabÇ haciendo la im†gen y poniendo mi nombre real en todas
+las im†genes, ya que quiero que se sepa quien hace las im†genes. Los delfines los puse
+porque me gustan y vi que adornaban muy bien.
+Extruyendo fue como lo hice todo, las letras, los delfines... porque no hab°a otro
+mÇtodo mejor, por lo que, con mucha paciencia y dedicaci¢n se me qued¢ medio bien.
+TIEMPO DE RENDER= 6 horas aprox.
+
+HABITA2
+-------
+Una vez consegu° hacer a FIGHTER, decid° hacer un personaje m†s "tosco" as° que me dio
+por hacer al mismo personaje pero en pijama y m†s gordo, adem†s para ambientar un poco
+lo puse sentado en la cama, en su habitaci¢n para dar aspecto de ser m†s vago que el
+luchador.
+Para ponerlo m†s gordo, lo £nico que tuve que hacer es ensanchar un poco el tronco para
+que tuviera m†s barriga y cambiar la textura para que estuviera en pijama, adem†s de eso
+puse el armario, que son todo cubos, y la cama, que adem†s de un cubo son dos extrusiones.
+TIEMPO DE RENDER= 9 horas aprox.
+
+HUMA
+----
+El nombre de "huma", en vez de poner ziggurat o algo as° viene de d¢nde me vino la idea.
+Estaba aburrido d†ndo clase de HUMAn°stica en el instituto y empezaron a hablar del
+ziggurat, y mostraron un dibujo que se quedaba muy result¢n, por lo que al final de la
+clase, ped° el dibujo para poder hacerlo en ordenador.
+Una vez obtuve el dibujo, cuando lleguÇ a mi casa, me puse a hacerlo de inmediato, y
+utilicÇ basicamente cubos, algunos cilindros (para las palmeras) y extrusiones para hacer
+las escaleras, tambiÇn utilicÇ algunas esferas. Para ambientar un poco le puse a los lados
+unos montes, que como a travÇs de bitmaps no me salen prefer° darles aspeco con MORAY
+editando un "beizer_patch", se que la puerta que hay arriba del todo es un poco peque§a
+pero como estaba as° dibujada he preferido dejarla. Las palmeras, a lo primero, quer°a que
+tuvieran m†s hojas pero cuando se empez¢ a relentizar MORAY por haber muchos objetos optÇ
+por poner pocas hojas.
+De esta im†gen estoy bastante orgulloso ya que est† (seg£n mi parecer) bastante bien, adem†s
+me cost¢ bastante hacerla ya que la parte posterior del ziggurat no aparec°a en el dibujo y
+tuve que imaginarmela, adem†s tuve que utilizar mucha memoria virtual para que no se
+relentizara demasiado.
+TIEMPO DE RENDER= 14 horas aprox.
+
+HUMA2
+-----
+Es la misma im†gen que la anterior pero con un cambio de c†mara, solamente hice la im†gen para
+que se viera mi ziggurat desde diferentes vistas, adem†s el anterior ten°a muy poco cielo y
+quer°a cambiar eso un poco.
+Solamente cambiÇ la camara y lo puse a renderizar, pero curiosamente tard¢ menos.
+TIEMPO DE RENDER= 10 horas aprox.
+
+HUMAUFO
+-------
+Aqu° se puede ver un ovni de fondo y lo que antes era un ziggurat. Esta im†gen la idee viendo
+stargate (por enÇsima vez), el cual me dio la idea que tal vez los ziggurat podr°an haber
+servido de naves espaciales con forma de monumento, que se transformaban cuando llegaba la nave
+nodriza y se llevaba a la gente que ten°a dentro para estudiarlos, esclavizarlos o hacer lo que
+ellos quisieran. Por lo cual me puse a pensar de que modo podr°a transformar el ziggurat para
+que diera aspecto de nave. Puse las escaleras detr†s, levantÇ las paredes, y algo m†s, tambiÇn
+utilizÇ un halo para simular el fuego propulsor de la nave.
+Estuve rotando todas las paredes, escaleras, etc. hasta llegar a poner las cosas donde yo quer°a,
+antes de eso hab°a dibujado como quer°a que quedara para hacerme una idea.
+TIEMPO DE RENDER= 15 horas aprox.
+
+LIBRO
+-----
+Evidentemente, no es un libro, pero quise ponerle ese nombre, ni siquiera tiene el mi nombre puesto
+porque iba a imprimir esa imagen para el bar de mi cu§ado, por lo que decid° dejarla as°.
+La im†gen en s° no es m†s que el fondo y el libro o men£ son cubos, que dentro hay algunos m†s para
+que dÇ sensaci¢n que hay p†ginas. La palabra "MENU" la hice en formato .GIF con el color de fondo
+de la portada del men£ y luego la inclu°.
+TIEMPO DE RENDER= 2 horas aprox.
+
+LIBRO3
+------
+Tercera parte del men£ anterior, la segunda fue borrada por accidente, y esta tercera tiene de
+diferencia el nombre y que tiene direcci¢n pero como as° me lo pidi¢ mi cu§ado, as° lo hice,
+adem†s como suelo sacarle dinerillo a algunos renders que hago a alguna gente, si me piden que
+cambie algo debo hacerlo.
+Con cambiar las letras de men£ y hacer otras con la direcci¢n y el nombre tuve bastante para
+hacer esta im†gen.
+TIEMPO DE RENDER= 2 horas aprox.
+
+LIGHT
+-----
+Una vez m†s me dio por hacer una de mis im†genes ufol¢gicas, en la cual da la sensaci¢n que un ovni
+quiere abducir a un hombre, el cual mira at¢nito al ovni.
+El ovni, es una esfera con 3 anillos alrededor, el cual est† un poco mejor hecho que el primero que
+hice pero, de todas maneras es muy simple, tengo varios ovnis hechos, este est† en medio de los bien
+hechos y los que eran un mal simulacro; al hombre, como ya lo ten°a de la imagen FIGHTER, solamente,
+lo seleccionÇ y lo salvÇ para luego poner MERGE, teniendo as° al personaje, luego con rotar un poco
+los brazos tuve bastante. El fondo es un bitmap de una ciudad. UtilicÇ atmosfera.
+TIEMPO DE RENDER= 18 horas aprox.
+
+LIGHTR
+------
+Una versi¢n mejorada a la anterior, la "R" que viene detr†s de LIGHT, es para indicar "REMIX". Aqu°
+utilicÇ una atmosfera m†s densa, adem†s quitÇ el bitmap y puse m†s ovnis. La verdad es que me gusta
+m†s esta im†gen por estar mejor hechos los ovnis y est† mejor
+ambientada.
+Me puse a crear un ovni m†s sotisficado, ya que el anterior no me gustaba, y como qued¢ result¢n
+hice varias copias. IntentÇ utilizar la atm¢sfera para que se viera un cilindro abductor pero como
+no se ve°a bien puse un cilindro de verdad.
+TIEMPO DE RENDER= 22 horas aprox.
+
+MANGA
+-----
+Soy un gran entusiasta del manga, tengo una veintena de pel°culas, mas las que regala Hobby Consolas,
+y cuando me comprÇ el escanner, lo primero que hice fue escanear el logo de MANGA, y luego lo pasÇ con
+PHOTOFINISH con un filtro como si fuera de piedra, y como me gust¢ decid° hacer una im†gen con ese logo
+de piedra. El caballero que guarda el logo de manga, no es nadie conocido, o sea que no me inspirÇ en
+ning£n personaje manga, pero como nunca hab°a hecho un caballero pues inclu° uno en la imagen.
+El suelo es un bitmap sacado del DOOM, y el caballero es el personaje de FIGHTER pero modificado,
+cambiandole colores, y pasandolo un poco a su tiempo, como no, utilizÇ extrusi¢n y superficies de
+revoluci¢n.
+TIEMPO DE RENDER= 17 horas aprox.
+
+MARS
+----
+Este es un personaje, que como su nombre indica no es de este planeta. Fue una im†gen de prueba para hacer
+la malla para hacer luego las posturas del mu§equito, ya que es uno de los luchadores de mi juego de lucha
+que estoy haciendo con DIV Games Studio (si alguien se apunta...).
+De todas maneras, este personajillo ya exist°a pero no en 3D, ya que como me apasiona
+dibujar, suelo crear mis propios personajes y les pongo un nombre y luego me pongo a dibujar en clase
+batallitas, escenas, etc. las cuales algunas suelo pasar al ordenador.
+Para hacerlo utilicÇ algunas superficies de revoluci¢n, superellipsoids para los brazos y piernas, y alguna
+que otra operaci¢n CSG para hacer los hombros, los ojos son esferas y el aura que tiene alrededor, la cual
+demuestra su fuerza y estado (como en Goku mas o menos) est† hecho con halos, por lo cual me tard¢ mucho,
+pero es que esta vez se pas¢ de la raya tardando, lo que creo (y lo he comprobado) es que cuando tengo el
+disco duro muy fragmentado de haber estado trasteando, luego para utilizar la memoria virtual tarda m†s y
+ese d°a estar°a muy, muy fragmentado por lo cual tard¢ un mont¢n, adem†s me fastidi¢ bastante ya que quer°a
+pasar unos trabajos del "insti" al ordenador para un examen y no pude.
+TIEMPO DE RENDER=42 horas aprox.
+
+MARS2
+-----
+Esto es una prueba, de lo que ser† el escenario de MARS, quise dar la sensaci¢n de estar en otro planeta, por
+lo cual puse de fondo algunos planetas, y agua en vez de suelo, para que pareciera un planeta entero de agua,
+pero el ring se me ha quedado un poco solo, y soso, porque es solo un cubo ah° en mitad del agua, le faltan
+adornos y dem†s tonter°as.
+Hice 2 esferas para los planetas y un cubo para el ring, ya est†.
+TIEMPO DE RENDER=2 horas aprox.
+
+MECHA2
+------
+Mi segundo mecha, al cual no le he puesto nombre, es, despuÇs de FADAO, uno de los m†s fuertes, y adem†s es su
+primo (FADAO es el de Zumosol) as° que si alguien se mete con Çl sale el otro a defenderle. Esos hombros tan
+enormes que tiene es para que pueda colocar mejor sus grandiosas armas que tiene. En la cabeza tiene un l†ser
+muy potente (como el de ARMA del agua de FFVII), adem†s al tener muchas articulaciones, le da tiempo a moverse
+r†pidamente y protejer cualquier †rea de ataque, en la espalda tiene unos propulsores para poder volar (igual de
+FADAO), los lanzamisiles que tiene a los lados son direccionables y por la parte de atr†s tambiÇn tiene misiles.
+La cabeza, por ser peque§a puede girar r†pidamente a cualquier sitio, incluso darse la vuelta para tirar su gran
+laser (donde tambiÇn est† su punto dÇbil). Los pies son un poco peque§os as° que con un impacto fuerte y de sorpresa
+puede caer, pero si est† prevenido volar† y desintegrar† al osado que le haya atacado.
+A base de extrusi¢n he hecho las piernas, cadera y tronco, los brazos son cilindros y esferas, los ejes o
+articulaciones son esferas, los lanzamisiles, tienen 25 misiles en cada cara, o sea que en total hay 100 misiles,
+los cuales est†n hechos con un cilindro y un cono. El agua y la arena con extrusi¢n. Y el flare a mano, adem†s adorna
+mucho.
+El archivo MECHA.ZIP es con el que hice la animaci¢n MECHA.AVI, en la que m†s que todo lo que hice fue ir copi†ndome
+de los archivos de ejemplo de POV para hacer la rotaci¢n y desplazamiento del flare. En verdad, cuando se hace una
+animaci¢n salen muchos .TGA los cuales el programa DTA los junta y hace un .FLI, pero le baja demasiado la calidad, as°
+que decid° pasarlo a .AVI manualmente, con la utilidad de edici¢n de video y ven°a con el CD-ROM de SUPER-AVI fui
+importando todos los archivos .TGA hasta hacer la animaci¢n y luego lo salvÇ como .AVI, no le puse sonido para no fastidiar
+la animaci¢n que se ha quedado muy bien.Al ser los .TGA con menos resoluci¢n tard¢ menos.
+
+TIEMPO DE RENDER=23 horas aprox.
+TIEMPO DE RENDER FRAMES=11 horas aprox.
+
+MECHAJCJ
+--------
+Este mecha me dio por hacerlo cuando vi Proyecto A-KO 2, que aunque en el 1 salen m†s mechas me entraron
+ganas de hacer uno cuando vi la segunda parte, me dio la idea de hacer un mecha gigantesco con grandes
+armas. Aunque tiene unos ca§ones muy potentes, es muy poco estable, deber°a tener al menos 2 o 4 patas m†s,
+por que con un golpe puede perder estabilidad y adem†s con el simple retroceso de los ca§ones perder°a el
+equilibrio, pero para ser mi primer mecha no est† mal.
+Los ca§ones los hice con superficies de revoluci¢n (rotat_sweep), las patas son conos y las rodillas esferas.
+TIEMPO DE RENDER= 10 horas aprox.
+
+MIOS
+----
+Estas im†genes, SON MIAS Y SOLO MIAS ®VALE? (si, como el Magnum). Ahora sin cachondeo: SON MIAS!!!!!
+El caso es que cuando yo era un novato y estaba aprendiendo en esto de hacer renders no ten°a ni idea de que
+hacia falta enviar los ficheros de generaci¢n para demostrar que no son copiados, y al no saberlo, una vez
+hacia el render borraba los ficheros (incluso los de MORAY para tener m†s HD, mira que era burro...!), por
+esa raz¢n no puedo dar constancia de que son mios, pero voy a dar unas explicancillas para que se sepa c¢mo
+he hecho las im†genes a ver si as° alguien me cree.
+DUERME: esta es pr†cticamente la misma que la de habita2, pero un poco anterior, con superficies de revoluci¢n
+y algunos bitmap hice la imagen. TIEMPO DE RENDER=7 horas aprox.
+MUEBLE&MUEBLE1:Un mueble, corriente y moliente, el cual est† hecho con cubos, tanto los cajones como lo dem†s,
+los pomos para abrir los cajones son esferas, la l†mpara, es un cono un poco transparente, con una esfera de
+bombilla, un cilindro de base, muchas esferas para la cadena acabados en cilindro y el suelo y pared dos planos,
+el plato es un cono algo aplastado invertido, la segunda imagen es pr†cticamente la misma pero descubr° la textura
+que se pod°a aplicar en los castillos que se hicieron hace tiempo en renderman°a y la utilicÇ para mi pared, pero
+me qued¢ desastroso.
+MU•ECO1: Esta es mi PRIMERA imagen, snif!, que tiempos..., la cual tiene muchos fallos, incluso pensÇ en mejorarla,
+por lo que puse el n£mero de versi¢n que era, pero al poco tiempo vi que era muy simple. La nieve son esferas, el
+cuerpo del mu§eco son esferas, el gorro un cilindro con un cilindro mas grande aplastado, bueno, tampoco me sali¢
+tan mal.
+OVNI: Mi segunda imagen, un OVNI, como no... la verdad es que es patater°simo, incluso peor que el mu§eco, ya que con
+el mu§eco al menos puse muchas esferas para hacer la nieve (aunque las esferas se ve°an por la mitad en el suelo),
+el ovni es una esfera y un aro, adem†s quien a simple vista no lo haya averiguado...
+TIO: Esto fue una prueba antes de hacer la imagen FIGHTER.JPG y DUERME.JPG, hice el mu§eco, y lo renderizÇ, como me
+gust¢ lo dejÇ por alg£n directorio por ah° tirado hasta que lo encontrÇ, pero claro, los ficheros de generaci¢n no los
+ten°a, ya que no pensaba hacer nada con esa im†gen.
+
+NACHOCAR
+--------
+Esta im†gen fue ideada en 10 minutos, y pasada a MORAY en unos 15 minutos, lo suficiente para aprender mi amigo a hacer
+ese prototipo de coche-telefono-lo que sea. Yo me empe§Ç en decirle a mi amigo que no era tan dif°cil hacer un render,
+al menos con entorno gr†fico, as° que lo puse delante del ordenador y que hiciera lo que pudiera.
+Se ve que las ruedas son esferas, hay por ah° unos cubos y una superficie de revoluci¢n que hice yo, ya que Çl no quer°a
+aprenderse eso (aunque ahora ya sabe). Se deduce que mi amigo se llama NACHO y que ha hecho un CAR.
+TIEMPO DE RENDER=20 min. 12 seg. exactamente
+
+NAVEJAN
+-------
+Otra im†gen que he hecho a medias, esta vez mi amigo Javier Alcaide Nadales (JAN), que si que sabe renderizar, vino a pasar
+unos dias en mi casa, y mientras yo dorm°a empez¢ a hacer la imagen, cuando despertÇ el se fue a ver Goku y yo la retoquÇ
+poniendole la atm¢sfera y las luces.
+®Que como se hizo? Pues ni idea, lo hizo mi amigo, pero como me ha dado permiso a enviar la im†gen
+con las m°as (ya que yo puse el ordenador y la retoquÇ) pues ya est†. Bueno, la atm¢sfera es del tipo 1...
+Ah! y tard¢ demasiado
+TIEMPO DE RENDER=21 horas aprox.
+
+OBSERVA
+-------
+OVNI supergigante encima de la tierra!, si eso parece aunque no quer°a que lo pareciera. Quer°a poner un ovni alej†ndose de
+la tierra, en el que se viera el humanoide y los controles del ovni, pero acerquÇ demasiado el ovni a la tierra y tal era muy
+peque§a y dej¢ una sombra pasmosa.
+El extraterrestre es una modificaci¢n de FIGHTER, incluso tiene menos pol°gonos, ya que la parte de abajo no est†, el ovni son
+unas esferas achatadas, con un bitmap de textura que borrÇ, a la tierra tambiÇn se le nota el bitmap, adem†s le puse un halo a
+la esfera superior del ovni para que diera m†s luz.
+TIEMPO DE RENDER=13 horas aprox.
+
+OJOTUNEL
+--------
+Una im†gen abstracta, o al menos eso parece a lo primero, pero en verdad es un ojo en el cual se le "ven las ideas" que
+es un campo muy bonito de los que casi ni quedan.
+El ojo es una esfera, el p†rpado tambiÇn, la "idea" es un bitmap y el t£nel que va hacia la "idea" es un cilindro
+bast†nte largo.
+TIEMPO DE RENDER=3 horas aprox.
+
+OSNI
+----
+Aqu° descubr° c¢mo utilizar la atm¢sfera (antes de que se publicara en renderman°a), as° que como los ovnis tienen muchas luches
+pues decid° hacer uno para probar, hay dos im†genes, una con la c†mara normal y la otra con el modo ojo de pez.
+Para hacer el ovni utilicÇ el mÇtodo que en OBSERVA, (bueno m†s bien al reves ya que esta es anterior), esferas, luego el planeta
+que hay por ah° que parece Marte es otra esfera y el mont¢n de luces que hay me fastidiaron la vida literalmente, porque me tard¢
+la im†gen con c†mara normal en hacerse una autÇntica eternidad y la otra casi nada. Les puse el nombre OSNI por no repetir con el
+fichero que ya hab°a hecho antes con nombre OVNI.JPG.El recibo de la luz vino esa vez algo desorbitado.
+TIEMPO DE RENDER OSNI.JPG=289 horas 27 minutos 47 segundos (≠≠y no es co§a!!!) exactamente
+TIEMPO DE RENDER OSNI2.JPG=53 horas 12 minutos 09 segundos exactamente
+
+PIEDRAS
+-------
+Esta im†gen fue por petici¢n de mi madre, que tuvo un sue§o, no se nada m†s.
+Una esfera, una extrusi¢n y atm¢sfera.
+TIEMPO DE RENDER=5 horas aprox.
+
+PLUSTIRO
+--------
+Este es el arma que tengo reservada para quien quiera pelear con mi mecha FADAO, la cual es un poco rara, pero a mi me gusta, se
+supone que es muy grande, por lo cual el ca§¢n grande (el de color oro) es el que tira el mayor tiro, pero como tambiÇn es muy
+potente, mientras recarga en la parte superior tiene unas ametralladoras que defienden de mientras. Todos esos
+aparatitos, luces y tonter°as las he puesto porque la gente tiene la man°a de pensar que todo lo futurista tiene que estar plagado
+de luces y chismes y aunque yo prefiero ponerlo sin todo eso por esa vez hice una excepci¢n. Por cierto, ®porquÇ las naves futuristas,
+los mechas/robots futuristas, etc. tienen que tener tantas imperfecciones, los cuales siempre se le aplica la textura gris con cuadrados
+desiguales? ®no se supone que al ser m†s futuristas son m†s perfectos, entonces porquÇ siempre queremos que dÇ la sensaci¢n que est†
+hecho a trozos y que se vean todos los ajustes, etc.? vaya man°a...
+La base del arma es un superellipsoid, y el tiro principal una superficie de revoluci¢n, lo dem†s son cilindros, cubos y esferas.
+TIEMPO DE RENDER=7 horas aprox.
+
+PROYECTO
+--------
+Aqu° se supone que est† un ovni bajando por el tuvo abductor para vernos y saludarnos, y mostrarse amigable, ya
+que siempre creemos que nos tienen que secuestrar o invadir (menos E.T.).
+AcabÇ de hacer el extraterreste de OBSERVA, y al ovni le quitÇ los mandos de control, puse un cilindro como tuvo
+abductor y de fondo otro ovni m†s, utilicÇ superficies de revoluci¢n para acabarlo.El nombre de proyecto fue porque pensaba que se
+iba a quedar esta im†gen en eso, en un proyecto, por falta de memoria, pero lo consegu°.
+TIEMPO DE RENDER=17 horas aprox.
+
+PUENTE
+------
+Esta im†gen es un "remix" de la que viene debajo, o sea TETRICO.JPG, pero con algunos cambios; aqu° yo quer°a dar la impresi¢n de
+que hay en alg£n lugar de este mundo en el que se puede tener contacto con los ovnis, pero est† tan perdido y alejado que es como
+otra dimensi¢n y es de otro tiempo, donde un paso en falso puede ser mortal.
+Para hacerla inclu° el ovni de PROYECTO.JPG, y puse halos para hacer esas "nubes", adem†s el puente lo alargÇ, pero me dio como fallo
+que algunos palos no coincidieron con las cuerdas y tales quedaron un poco raras, la niebla que hay en el precipio da poca sensaci¢n pero
+despuÇs de todo no est† mal. Los montes los cog° de HUMA.JPG y los levantÇ un poco m†s.
+TIEMPO DE RENDER=31 horas aprox.
+
+TETRICO
+-------
+Es una "copia" o inspiraci¢n en el Chronicles of the Sword (vaya royo de juego), cuando se va a Lyonesse hay una im†gen muy parecida a esta
+y yo pues intentÇ hacer algo parecido. Las im†genes del juego est†n bien, pero el juego...
+Las calaberas las encontrÇ por ah° ya hechas.
+Para hacer el puente utilicÇ muchos aros para las cuerdas, cubos para las tablas, y extrusi¢n para los adornos que hay en los palos que
+sujetan el puente. Las piedras son superficies de revoluci¢n. No me gusta porque el puente deber°a de ser mucho m†s largo y da aspecto
+de poder saltar de un lado a otro sin hacer falta el puente.
+TIEMPO DE RENDER=14 horas aprox.
+
+VELA
+----
+Una persona, que est† tranquilamente en la oscuridad, con una vela de acompa§ante, o alguien que no tiene luz y prefiere
+comprar velas, exactamente no sÇ que quer°a mostar. Como adorno no falta un ovni.
+La vela es un "bicubic_path", o algo as° no me acuerdo, lo que sÇ es que al darle al bot¢n me sali¢ un cilindro que podia modificar.
+La persona es exactamente la de fighter, pero con otras texturas, y posici¢n cambiada, el fuego de la vela lo quer°a hacer con halos pero no
+me sal°a y como me volv° medio loco intentando saber porquÇ no se ve°a usÇ metodos m†s rudimentarios. Alg£n d°a tengo que hacer una vela que
+tenga como fuego unos halos y un ovni con muchos flares. Para hacer el armario fueron todo cubos y alg£n que otro aro, tambiÇn puse la lamparita
+de MI fichero MUEBLE.JPG, la cual tuve que volver a hacer ya que no ten°a los archivos de generaci¢n.
+TIEMPO DE RENDER=24 horas aprox.
+
+
+Nota: Los tiempos de render, los tengo apuntados, pero siempre que acababa el
+ordenador de renderizar yo los redondeaba quitandole los minutos y segundos,
+pero las im†genes que m†s me tardaron copiÇ el tiempo °ntegramente. Para que
+se tirara tanto tiempo no encendia el ordenador un rato y luego segu°a al d°a
+siguiente, sino que lo pon°a a renderizar y hac°a vida normal yendo al
+instituto, con los amigos, etc. hasta que acababa, ya que si lo paraba y segu°a
+con la opci¢n +C nunca acababa porque el parsing me ha llegado a tardar hasta
+3 horas, as° que cada vez que empezara para continuar otra vez el parsing...
+Los archivos .ZIP y .MDL me da igual que otra gente los utilice pero que
+digan que los archivos son de GEHNI.
+
+*****************************************************************************
+NOTA IMPORTANTE: Quiero saber si alguna de estas im†genes tiene calidad       *
+suficiente como para ganar en el concurso de PIXEL A PIXEL y si es as° quiero *
+saber cu†l es, ya que no tengo dineros como para mandar 50 discos para ir     *
+probando una por una y la que cre°a que iba a ganar (BARLAURA.JPG) no gan¢.   *
+*****************************************************************************
+
